@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "io.github.profeduardohis_tech.twa",
+        "sha256_cert_fingerprints": ["E9:53:2D:44:F3:7A:6B:AB:44:C4:5F:64:06:39:7F:A1:5B:5C:84:F1:35:50:79:7D:26:52:0D:84:2B:12:7C:A0"]
+      }
+    }]
