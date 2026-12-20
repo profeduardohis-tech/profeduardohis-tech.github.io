@@ -3,9 +3,9 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.github.herik.treino",
+      "package_name": "io.github.profeduardohis_tech.twa",
       "sha256_cert_fingerprints": [
-        "CODIGO_LONGO_DO_SEU_APP"
+        "E9:53:2D:44:F3:7A:6B:AB:44:C4:5F:64:06:39:7F:A1:5B:5C:84:F1:35:50:79:7D:26:52:0D:84:2B:12:7C:A0"
       ]
     }
   },
@@ -13,10 +13,11 @@
     "relation": ["delegate_permission/common.handle_all_urls"],
     "target": {
       "namespace": "android_app",
-      "package_name": "io.github.catarina.treino",
+      "package_name": "io.github.profeduardohis_tech.catarina",
       "sha256_cert_fingerprints": [
-        "CODIGO_LONGO_DO_APP_DA_CATARINA"
+        "57:D0:1B:85:5A:9B:54:94:56:DE:3F:E6:69:4D:58:E7:86:0F:3F:F9:61:B0:2C:C8:77:51:42:2B:57:12:9E:A6"
       ]
     }
   }
 ]
+
